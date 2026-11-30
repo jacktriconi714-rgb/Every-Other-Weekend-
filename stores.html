@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Request a store — Every Other Weekend</title>
+<title>Request a store — Title</title>
 <meta name="description" content="Not on shelves yet. Tell us where you shop and we’ll show up with a bottle and your request in hand.">
-<meta property="og:title" content="Request a store — Every Other Weekend">
+<meta property="og:title" content="Request a store — Title">
 <meta property="og:description" content="Not on shelves yet. Tell us where you shop and we’ll show up with a bottle and your request in hand.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://everyotherweekendco.netlify.app/stores.html">
 <meta property="og:image" content="https://everyotherweekendco.netlify.app/img/og-share.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Every Other Weekend: good on everything. Pre-order, $0 today.">
+<meta property="og:image:alt" content="Title: good on everything. Pre-order, $0 today.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="img/favicon.png">
@@ -27,7 +27,7 @@
 <div data-eow>
 <header class="site-header">
 <nav aria-label="Main" class="wrap site-nav">
-<a href="index.html#top" class="wordmark">Every Other Weekend</a>
+<a href="index.html#top" class="wordmark">Title</a>
 <div class="nav-links">
 <a href="index.html#flavors">Flavors</a><a href="index.html#story">Story</a><a href="stores.html">Request a store</a>
 <a href="preorder.html" class="btn btn-primary btn-sm">Pre-order</a>
@@ -69,7 +69,7 @@
 <p class="eyebrow">Request sent</p>
 <h2 class="h-section">Your vote counts.</h2>
 <p class="muted">We’ve got your request for <span data-t="storeLabel"></span>. We’ll take it from here and email you when it’s on the shelf.</p>
-<p class="muted">Questions? Email <a href="mailto:everyotherweekendsauce@gmail.com?subject=Store%20request">everyotherweekendsauce@gmail.com</a> with the store’s name and city, or DM <a href="https://www.instagram.com/everyotherweekend/" target="_blank" rel="noopener">@everyotherweekend</a>.</p>
+<p class="muted">Questions? Email <a href="mailto:everyotherweekendsauce@gmail.com?subject=Store%20request">everyotherweekendsauce@gmail.com</a> with the store’s name and city, or DM <a href="https://www.instagram.com/" target="_blank" rel="noopener">@title</a>.</p>
 <div class="row-tight">
 <button type="button" class="btn btn-primary btn-sm" data-share>Know someone who grills? Send them this</button>
 <button type="button" class="btn btn-ghost btn-sm" data-click="another">Request another store</button>
@@ -104,14 +104,14 @@
 <div class="wrap">
 <div class="cols">
 <div class="col">
-<span class="wordmark">Every Other Weekend</span>
-<span class="muted" style="font-size: 15px; line-height: 1.55; max-width: 22rem">Small-batch sauces for the every-other-weekend chef. Pre-orders are open for the first batch.</span>
+<span class="wordmark">Title</span>
+<span class="muted" style="font-size: 15px; line-height: 1.55; max-width: 22rem">Small-batch sauces for people who can’t cook (yet). Pre-orders are open for the first batch.</span>
 </div>
 <div class="col">
 <h2>Get in touch</h2>
 <a href="mailto:everyotherweekendsauce@gmail.com?subject=Hello%20from%20the%20website">everyotherweekendsauce@gmail.com</a>
-<a href="https://www.instagram.com/everyotherweekend/" target="_blank" rel="noopener">Instagram · @everyotherweekend</a>
-<a href="https://www.tiktok.com/@everyotherweekend" target="_blank" rel="noopener">TikTok · @everyotherweekend</a>
+<a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram · @title</a>
+<a href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok · @title</a>
 </div>
 <div class="col">
 <h2>Stores and wholesale</h2>
@@ -126,7 +126,7 @@
 <a href="index.html#faq">FAQ</a>
 </div>
 </div>
-<p class="legal">© 2026 Every Other Weekend. Good on everything. Even their cooking.</p>
+<p class="legal">© 2026 Title. Good on everything. Even their cooking.</p>
 </div>
 </footer>
 </div>
@@ -167,9 +167,9 @@ self.setState({ sending: false, sendFailed: true, err: 'Sorry, that didn’t go 
 renderVals() {
 var s = this.st(), self = this;
 var href = this.mailHref('Store request: ' + (s.store.trim() || 'a store near me') + (s.where.trim() ? ' (' + s.where.trim() + ')' : ''), [
-'Hi Every Other Weekend!', '', 'Please get the sauce into this store:', '',
+'Hi Title!', '', 'Please get the sauce into this store:', '',
 'Store: ' + (s.store.trim() || '-'), 'City or ZIP: ' + (s.where.trim() || '-'), '',
-'Name: ' + (s.name.trim() || '-'), 'Email: ' + (s.email.trim() || '-'), '', 'Tell me when it lands on the shelf.', '', '(Sent from the Every Other Weekend website)']);
+'Name: ' + (s.name.trim() || '-'), 'Email: ' + (s.email.trim() || '-'), '', 'Tell me when it lands on the shelf.', '', '(Sent from the Title website)']);
 return { store: s.store, where: s.where, name: s.name, email: s.email, err: s.err, hasErr: !!s.err, sent: s.sent, notSent: !s.sent,
 reqHref: href, storeLabel: s.store.trim() || 'your store',
 setStore: this.setter('store'), setWhere: this.setter('where'), setName: this.setter('name'), setEmail: this.setter('email'),

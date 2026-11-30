@@ -37,7 +37,7 @@ test('preorderSendsSameEmail', async () => {
   await page.locator('[data-click="place"]').click();
   await settle(page);
   eq(posts.length, 1, 'posts');
-  assert(/^Pre-order EOW-\d{4}: /.test(posts[0]._subject), 'subject ' + posts[0]._subject);
+  assert(/^Pre-order ORD-\d{4}: /.test(posts[0]._subject), 'subject ' + posts[0]._subject);
   assert(posts[0].message.includes('$0 today'), 'message missing $0 today');
 });
 
