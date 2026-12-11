@@ -45,14 +45,17 @@ def og(src, fpath):
 def favicon(fpath):
     im = Image.new('RGB', (180, 180), BG)
     d = ImageDraw.Draw(im)
-    # logo mark: the "checked O" (matches img/logo-mark.svg)
-    k = 1.8
-    d.ellipse((10 * k, 10 * k, 90 * k, 90 * k), outline=TEXT, width=int(17 * k))
-    pts = [(32 * k, 52 * k), (45 * k, 64 * k), (69 * k, 36 * k)]
-    d.line(pts, fill=EMBER, width=int(13 * k), joint='curve')
+    # logo mark: solid ember disc, cream check, one sauce drip (matches img/logo-mark.svg)
+    k = 1.5
+    ox, oy = 15, 6
+    P = lambda x, y: (ox + x * k, oy + y * k)
+    d.ellipse((*P(4, 4), *P(96, 96)), fill=EMBER)
+    d.rounded_rectangle((*P(65.5, 80), *P(74.5, 104)), radius=int(4.5 * k), fill=EMBER)
+    pts = [P(30, 52), P(44, 66), P(71, 35)]
+    d.line(pts, fill=TEXT, width=int(12 * k), joint='curve')
     for x, y in pts:
-        r = 6.5 * k
-        d.ellipse((x - r, y - r, x + r, y + r), fill=EMBER)
+        r = 6 * k
+        d.ellipse((x - r, y - r, x + r, y + r), fill=TEXT)
     im.save(os.path.join(OUT, 'favicon.png'), 'PNG', optimize=True)
 
 
