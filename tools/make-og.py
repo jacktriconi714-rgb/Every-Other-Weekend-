@@ -45,13 +45,14 @@ def og(src, fpath):
 def favicon(fpath):
     im = Image.new('RGB', (180, 180), BG)
     d = ImageDraw.Draw(im)
-    # logo mark: checkbox whose check breaks out of the box (matches img/logo-mark.svg)
+    # logo mark: the "checked O" (matches img/logo-mark.svg)
     k = 1.8
-    d.rounded_rectangle((8 * k, 22 * k, 74 * k, 88 * k), radius=int(9 * k), outline=TEXT, width=int(7 * k))
-    d.line([(24 * k, 55 * k), (41 * k, 72 * k), (92 * k, 10 * k)], fill=EMBER, width=int(12 * k), joint='curve')
-    for x, y in [(24, 55), (41, 72), (92, 10)]:
-        r = 6 * k
-        d.ellipse((x * k - r, y * k - r, x * k + r, y * k + r), fill=EMBER)
+    d.ellipse((10 * k, 10 * k, 90 * k, 90 * k), outline=TEXT, width=int(17 * k))
+    pts = [(32 * k, 52 * k), (45 * k, 64 * k), (69 * k, 36 * k)]
+    d.line(pts, fill=EMBER, width=int(13 * k), joint='curve')
+    for x, y in pts:
+        r = 6.5 * k
+        d.ellipse((x - r, y - r, x + r, y + r), fill=EMBER)
     im.save(os.path.join(OUT, 'favicon.png'), 'PNG', optimize=True)
 
 
