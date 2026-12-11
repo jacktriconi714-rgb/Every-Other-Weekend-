@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pre-order — Title</title>
+<title>Pre-order — Good On Everything</title>
 <meta name="description" content="Hold your bottles from the very first batch for $5.99 each instead of $7.99. Three flavors, zero judgement, and nothing to pay today.">
-<meta property="og:title" content="Pre-order — Title">
+<meta property="og:title" content="Pre-order — Good On Everything">
 <meta property="og:description" content="Hold your bottles from the very first batch for $5.99 each instead of $7.99. Three flavors, zero judgement, and nothing to pay today.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://everyotherweekendco.netlify.app/preorder.html">
 <meta property="og:image" content="https://everyotherweekendco.netlify.app/img/og-share.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Title: good on everything. Pre-order, $0 today.">
+<meta property="og:image:alt" content="Good On Everything. We Checked. Pre-order, $0 today.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="img/favicon.png">
@@ -27,7 +27,7 @@
 <div data-eow>
 <header class="site-header">
 <nav aria-label="Main" class="wrap site-nav">
-<a href="index.html#top" class="wordmark">Title</a>
+<a href="index.html#top" class="wordmark"><img src="img/logo-mark.svg" alt="" width="26" height="26" class="wordmark-mark">Good On Everything</a>
 <div class="nav-links">
 <a href="index.html#flavors">Flavors</a><a href="index.html#story">Story</a><a href="stores.html">Request a store</a>
 <a href="preorder.html" class="btn btn-primary btn-sm">Pre-order</a>
@@ -57,7 +57,7 @@
 <h2 class="h-section">Your bottles are on hold.</h2>
 <p class="lede">We’re holding <span data-t="summary"></span> for you<span data-t="nComma"></span> at $5.99 a bottle. When the batch is ready, we’ll email you and you’ll have 7 days to claim them at that price. Nothing to pay before then.</p>
 <p class="price"><span data-t="subtotal"></span> reserved price · $0.00 today</p>
-<p class="muted">Questions? Email <a href="mailto:everyotherweekendsauce@gmail.com?subject=Pre-order">everyotherweekendsauce@gmail.com</a> with what you’d like, or DM <a href="https://www.instagram.com/" target="_blank" rel="noopener">@title</a>.</p>
+<p class="muted">Questions? Email <a href="mailto:everyotherweekendsauce@gmail.com?subject=Pre-order">everyotherweekendsauce@gmail.com</a> with what you’d like, or DM us on <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>.</p>
 <div class="row-tight">
 <button type="button" class="btn btn-primary btn-sm" data-share>Know someone who grills? Send them this</button>
 <button type="button" class="btn btn-ghost btn-sm" data-click="editOrder">Change my order</button>
@@ -145,14 +145,14 @@
 <div class="wrap">
 <div class="cols">
 <div class="col">
-<span class="wordmark">Title</span>
+<span class="wordmark"><img src="img/logo-mark.svg" alt="" width="26" height="26" class="wordmark-mark">Good On Everything</span>
 <span class="muted" style="font-size: 15px; line-height: 1.55; max-width: 22rem">Small-batch sauces for people who can’t cook (yet). Pre-orders are open for the first batch.</span>
 </div>
 <div class="col">
 <h2>Get in touch</h2>
 <a href="mailto:everyotherweekendsauce@gmail.com?subject=Hello%20from%20the%20website">everyotherweekendsauce@gmail.com</a>
-<a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram · @title</a>
-<a href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok · @title</a>
+<a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+<a href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok</a>
 </div>
 <div class="col">
 <h2>Stores and wholesale</h2>
@@ -167,7 +167,7 @@
 <a href="index.html#faq">FAQ</a>
 </div>
 </div>
-<p class="legal">© 2026 Title. Good on everything. Even their cooking.</p>
+<p class="legal">© 2026 Good On Everything. We Checked.</p>
 </div>
 </footer>
 </div>
@@ -222,11 +222,11 @@ var qty = [s.q1, s.q2, s.q3], count = qty[0] + qty[1] + qty[2];
 var subtotal = count * C.price;
 var lines = qty.map(function (q, i) { return q ? q + ' × ' + C.names[i + 1] : null; }).filter(Boolean);
 var href = this.mailHref('Pre-order ' + s.orderNo + ': ' + (s.name.trim() || 'new order'), [
-'Hi Title!', '', 'I’d like to pre-order from the first batch:', ''
+'Hi Good On Everything!', '', 'I’d like to pre-order from the first batch:', ''
 ].concat(lines.map(function (l) { return '  ' + l; })).concat([
 '', 'Bottles: ' + count + ' (' + money(subtotal) + ' reserved price, $0 today)', '',
 'Name: ' + (s.name.trim() || '-'), 'Email: ' + (s.email.trim() || '-'), 'ZIP: ' + (s.zip || '-'), 'Phone: ' + (s.phone.trim() || '-'),
-'Note: ' + (s.note.trim() || '-'), '', 'Pre-order number: ' + s.orderNo, '(Sent from the Title website)']));
+'Note: ' + (s.note.trim() || '-'), '', 'Pre-order number: ' + s.orderNo, '(Sent from the Good On Everything website)']));
 var v = { placed: s.placed, notPlaced: !s.placed, empty: count === 0, orderNo: s.orderNo, err: s.err, hasErr: !!s.err,
 count: count, subtotal: money(subtotal), saved: money(count * (C.regular - C.price)), orderHref: href, summary: lines.join(', ') || 'nothing yet',
 nComma: s.name.trim() ? ', ' + s.name.trim().split(/\s+/)[0] : '',

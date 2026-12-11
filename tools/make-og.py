@@ -33,22 +33,25 @@ def og(src, fpath):
     d = ImageDraw.Draw(im)
     d.text((64, 70), 'BATCH 001 · PRE-SALE OPEN', font=font(26, fpath), fill=(240, 138, 75))
     big = font(92, fpath)
-    for i, line in enumerate(['GOOD ON', 'EVERYTHING.']):
+    for i, line in enumerate(['GOOD ON', 'EVERYTHING']):
         d.text((60, 130 + i * 96), line, font=big, fill=TEXT)
-    d.text((64, 350), 'Even their cooking.', font=font(40, fpath), fill=TEXT)
+    d.text((64, 350), 'We Checked.', font=font(40, fpath), fill=TEXT)
     d.rounded_rectangle((64, 470, 470, 540), radius=8, fill=EMBER)
     d.text((88, 486), 'PRE-ORDER · $0 TODAY', font=font(30, fpath), fill=(22, 12, 7))
-    d.text((64, 572), 'TITLE', font=font(22, fpath), fill=(191, 180, 166))
+    d.text((64, 572), 'SMALL-BATCH SAUCE · LOS ANGELES', font=font(22, fpath), fill=(191, 180, 166))
     im.save(os.path.join(OUT, 'og-share.jpg'), 'JPEG', quality=82, progressive=True, optimize=True)
 
 
 def favicon(fpath):
     im = Image.new('RGB', (180, 180), BG)
     d = ImageDraw.Draw(im)
-    d.rounded_rectangle((10, 10, 170, 170), radius=28, outline=EMBER, width=6)
-    f = font(72, fpath)
-    w = d.textlength('T', font=f)
-    d.text(((180 - w) / 2, 46), 'T', font=f, fill=TEXT)
+    # logo mark: checkbox whose check breaks out of the box (matches img/logo-mark.svg)
+    k = 1.8
+    d.rounded_rectangle((8 * k, 22 * k, 74 * k, 88 * k), radius=int(9 * k), outline=TEXT, width=int(7 * k))
+    d.line([(24 * k, 55 * k), (41 * k, 72 * k), (92 * k, 10 * k)], fill=EMBER, width=int(12 * k), joint='curve')
+    for x, y in [(24, 55), (41, 72), (92, 10)]:
+        r = 6 * k
+        d.ellipse((x * k - r, y * k - r, x * k + r, y * k + r), fill=EMBER)
     im.save(os.path.join(OUT, 'favicon.png'), 'PNG', optimize=True)
 
 

@@ -65,7 +65,7 @@ test('noDrawnBottles', async () => {
 
 test('photosHaveAltAndSize', async () => {
   const { page } = await openPage('/');
-  const bad = await page.evaluate(() => [...document.querySelectorAll('img:not(.bottle)')].filter((img) => {
+  const bad = await page.evaluate(() => [...document.querySelectorAll('img:not(.bottle):not(.wordmark-mark)')].filter((img) => {
     const isHero = !!img.closest('#top');
     return !img.getAttribute('alt') || !img.getAttribute('width') || !img.getAttribute('height') || (!isHero && img.getAttribute('loading') !== 'lazy');
   }).map((i) => i.outerHTML.slice(0, 80)));

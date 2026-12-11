@@ -95,3 +95,5 @@ p { margin: 0; }
 .site-footer a { text-decoration: none; padding: 6px 0; font-size: 15px; font-weight: 500; overflow-wrap: anywhere; }
 .site-footer a:hover { text-decoration: underline; }
 .site-footer .legal { margin-top: 44px; padding: 24px 0 36px; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); }
+.wordmark { display: inline-flex; align-items: center; gap: 10px; }
+.wordmark-mark { width: 26px; height: 26px; flex: none; }

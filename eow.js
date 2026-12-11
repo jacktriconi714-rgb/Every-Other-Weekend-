@@ -1,4 +1,4 @@
-/* Title: tiny page runtime + form sending */
+/* Good On Everything: tiny page runtime + form sending */
 class DCLogic {
   constructor() { this.props = {}; this.state = {}; }
   setState(o) { this.state = Object.assign({}, this.state, o); if (this._render) this._render(); }
@@ -14,9 +14,9 @@ var EOW_CONFIG = Object.assign({
 }, window.EOW_CONFIG_OVERRIDE || {});
 // Confirmation emails sent to the person who filled the form (only while EOW_CONFIG.confirmEmails is true).
 var EOW_CONFIRM = {
-  signup: "Thanks for joining the Title pre-sale list!\n\nYou're officially first in line. We'll email you when Batch 001 is ready to ship and when we land on a shelf near you. No spam, just sauce news.\n\nWant to lock in bottles now? Reserve them for $5.99 each (regular $7.99), nothing to pay today: https://everyotherweekendco.netlify.app/preorder.html\n\nTalk soon,\nJack\nTitle\nInstagram and TikTok: @title",
-  preorder: "Your Title pre-order is in!\n\nWe're holding your bottles from Batch 001 at the reserved price of $5.99 each (regular $7.99). There's nothing to pay today.\n\nHere's what happens next: when the batch is bottled and ready to ship, we'll email you with your total and shipping cost. You'll then have 7 days to claim your bottles at the reserved price. Want to change or cancel before then? Just reply to this email.\n\nThanks for backing us this early. It means a lot.\n\nJack\nTitle\nInstagram and TikTok: @title",
-  store: "Thanks for requesting Title at your store!\n\nWe got your request. Every request goes on the list we bring when we pitch that store, and the more people ask, the faster it happens. We'll email you the day it lands on the shelf.\n\nCan't wait that long? Reserve bottles from the first batch for $5.99 each (regular $7.99), nothing to pay today: https://everyotherweekendco.netlify.app/preorder.html\n\nJack\nTitle\nInstagram and TikTok: @title"
+  signup: "Thanks for joining the Good On Everything pre-sale list!\n\nYou're officially first in line. We'll email you when Batch 001 is ready to ship and when we land on a shelf near you. No spam, just sauce news.\n\nWant to lock in bottles now? Reserve them for $5.99 each (regular $7.99), nothing to pay today: https://everyotherweekendco.netlify.app/preorder.html\n\nTalk soon,\nJack\nGood On Everything",
+  preorder: "Your Good On Everything pre-order is in!\n\nWe're holding your bottles from Batch 001 at the reserved price of $5.99 each (regular $7.99). There's nothing to pay today.\n\nHere's what happens next: when the batch is bottled and ready to ship, we'll email you with your total and shipping cost. You'll then have 7 days to claim your bottles at the reserved price. Want to change or cancel before then? Just reply to this email.\n\nThanks for backing us this early. It means a lot.\n\nJack\nGood On Everything",
+  store: "Thanks for requesting Good On Everything at your store!\n\nWe got your request. Every request goes on the list we bring when we pitch that store, and the more people ask, the faster it happens. We'll email you the day it lands on the shelf.\n\nCan't wait that long? Reserve bottles from the first batch for $5.99 each (regular $7.99), nothing to pay today: https://everyotherweekendco.netlify.app/preorder.html\n\nJack\nGood On Everything"
 };
 var EOW_FORM_URL = 'https://formsubmit.co/ajax/everyotherweekendsauce@gmail.com';
 function eowSend(subject, message, replyTo, kind) {
@@ -98,7 +98,7 @@ function eowApplyConfig(root) {
 function eowShare(btn) {
   var url = EOW_CONFIG.siteUrl;
   if (navigator.share) {
-    navigator.share({ title: 'Title', text: 'Know someone who grills? Send them this.', url: url }).catch(function () {});
+    navigator.share({ title: 'Good On Everything', text: 'Know someone who grills? Send them this.', url: url }).catch(function () {});
     return;
   }
   var done = function () { btn.textContent = 'Link copied'; };
