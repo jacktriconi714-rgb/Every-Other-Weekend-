@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pre-order — Good On Everything</title>
+<title>Pre-order — That Sauce</title>
 <meta name="description" content="Hold your bottles from the very first batch for $5.99 each instead of $7.99. Three flavors, zero judgement, and nothing to pay today.">
-<meta property="og:title" content="Pre-order — Good On Everything">
+<meta property="og:title" content="Pre-order — That Sauce">
 <meta property="og:description" content="Hold your bottles from the very first batch for $5.99 each instead of $7.99. Three flavors, zero judgement, and nothing to pay today.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://everyotherweekendco.netlify.app/preorder.html">
 <meta property="og:image" content="https://everyotherweekendco.netlify.app/img/og-share.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Good On Everything. We Checked. Pre-order, $0 today.">
+<meta property="og:image:alt" content="That Sauce. Good on everything. Pre-order, $0 today.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="img/favicon.png">
@@ -27,7 +27,7 @@
 <div data-eow>
 <header class="site-header">
 <nav aria-label="Main" class="wrap site-nav">
-<a href="index.html#top" class="wordmark">Go<span class="o-check"><span class="sr-only">o</span><img src="img/logo-mark.svg" alt="" width="100" height="110" class="o-check-img"></span>d On Everything</a>
+<a href="index.html#top" class="wordmark">That Sa<span class="u-drip">u<span class="drip" aria-hidden="true"></span></span>ce</a>
 <div class="nav-links">
 <a href="index.html#flavors">Flavors</a><a href="index.html#story">Story</a><a href="stores.html">Request a store</a>
 <a href="preorder.html" class="btn btn-primary btn-sm">Pre-order</a>
@@ -145,7 +145,7 @@
 <div class="wrap">
 <div class="cols">
 <div class="col">
-<span class="wordmark">Go<span class="o-check"><span class="sr-only">o</span><img src="img/logo-mark.svg" alt="" width="100" height="110" class="o-check-img"></span>d On Everything</span>
+<span class="wordmark">That Sa<span class="u-drip">u<span class="drip" aria-hidden="true"></span></span>ce</span>
 <span class="muted" style="font-size: 15px; line-height: 1.55; max-width: 22rem">Small-batch sauces for people who can’t cook (yet). Pre-orders are open for the first batch.</span>
 </div>
 <div class="col">
@@ -167,7 +167,7 @@
 <a href="index.html#faq">FAQ</a>
 </div>
 </div>
-<p class="legal">© 2026 Good On Everything. We Checked.</p>
+<p class="legal">© 2026 That Sauce. Good on everything.</p>
 </div>
 </footer>
 </div>
@@ -222,11 +222,11 @@ var qty = [s.q1, s.q2, s.q3], count = qty[0] + qty[1] + qty[2];
 var subtotal = count * C.price;
 var lines = qty.map(function (q, i) { return q ? q + ' × ' + C.names[i + 1] : null; }).filter(Boolean);
 var href = this.mailHref('Pre-order ' + s.orderNo + ': ' + (s.name.trim() || 'new order'), [
-'Hi Good On Everything!', '', 'I’d like to pre-order from the first batch:', ''
+'Hi That Sauce!', '', 'I’d like to pre-order from the first batch:', ''
 ].concat(lines.map(function (l) { return '  ' + l; })).concat([
 '', 'Bottles: ' + count + ' (' + money(subtotal) + ' reserved price, $0 today)', '',
 'Name: ' + (s.name.trim() || '-'), 'Email: ' + (s.email.trim() || '-'), 'ZIP: ' + (s.zip || '-'), 'Phone: ' + (s.phone.trim() || '-'),
-'Note: ' + (s.note.trim() || '-'), '', 'Pre-order number: ' + s.orderNo, '(Sent from the Good On Everything website)']));
+'Note: ' + (s.note.trim() || '-'), '', 'Pre-order number: ' + s.orderNo, '(Sent from the That Sauce website)']));
 var v = { placed: s.placed, notPlaced: !s.placed, empty: count === 0, orderNo: s.orderNo, err: s.err, hasErr: !!s.err,
 count: count, subtotal: money(subtotal), saved: money(count * (C.regular - C.price)), orderHref: href, summary: lines.join(', ') || 'nothing yet',
 nComma: s.name.trim() ? ', ' + s.name.trim().split(/\s+/)[0] : '',
