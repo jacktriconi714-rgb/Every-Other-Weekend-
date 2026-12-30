@@ -1,6 +1,6 @@
-# Title website
+# That Sauce website
 
-Static site for the Title sauce brand. No build step: Netlify publishes this folder as-is.
+Static site for the That Sauce sauce brand. No build step: Netlify publishes this folder as-is.
 
 - `index.html`: home (flavors, story, FAQ, pre-sale list sign-up)
 - `preorder.html`: pre-order (no payment taken)
