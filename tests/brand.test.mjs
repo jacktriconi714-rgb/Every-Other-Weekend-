@@ -37,3 +37,10 @@ test('oldNameAndDadAngleGone', async () => {
     assert(!/\bdads?\b|dad’s|\bkids?\b|friday pickup|custody/i.test(all), p + ' still has the dad/kids angle');
   }
 });
+
+test('noDripOnTheName', async () => {
+  for (const p of ['/', '/preorder.html', '/stores.html']) {
+    const { page } = await openPage(p);
+    eq(await page.locator('.drip').count(), 0, p + ' drip');
+  }
+});

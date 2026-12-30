@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build img/og-share.jpg (1200x630 link preview) and img/favicon.png (180x180).
 
-Usage: python3 tools/make-og.py <hero source photo> [font.otf]
+Usage: python3 tools/make-og.py <hero source photo> <square logo png> [font.otf]
 Dev-only tool; needs Pillow. Default font: Inter Display Black if installed.
 """
 import os
@@ -42,20 +42,16 @@ def og(src, fpath):
     im.save(os.path.join(OUT, 'og-share.jpg'), 'JPEG', quality=82, progressive=True, optimize=True)
 
 
-def favicon(fpath):
-    im = Image.new('RGB', (180, 180), BG)
-    d = ImageDraw.Draw(im)
-    # mark: TS monogram with one ember sauce drip (matches the label drip)
-    f = font(96, fpath)
-    w = d.textlength('TS', font=f)
-    d.text(((180 - w) / 2, 22), 'TS', font=f, fill=TEXT)
-    d.rounded_rectangle((83, 100, 97, 140), radius=6, fill=EMBER)
-    d.ellipse((79, 128, 101, 150), fill=EMBER)
-    im.save(os.path.join(OUT, 'favicon.png'), 'PNG', optimize=True)
+def favicon(mark):
+    # The squeeze-bottle TS mark, cropped close so it reads at tab size.
+    im = Image.open(mark).convert('RGB')
+    s = im.width / 1080
+    im = im.crop([round(v * s) for v in (100, 96, 980, 976)])
+    im.resize((180, 180), Image.LANCZOS).save(os.path.join(OUT, 'favicon.png'), 'PNG', optimize=True)
 
 
 if __name__ == '__main__':
-    fp = sys.argv[2] if len(sys.argv) > 2 else FONT
+    fp = sys.argv[3] if len(sys.argv) > 3 else FONT
     og(sys.argv[1], fp)
-    favicon(fp)
+    favicon(sys.argv[2])
     print('wrote og-share.jpg and favicon.png')

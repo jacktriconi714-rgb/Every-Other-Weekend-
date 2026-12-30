@@ -96,9 +96,4 @@ p { margin: 0; }
 .site-footer a:hover { text-decoration: underline; }
 .site-footer .legal { margin-top: 44px; padding: 24px 0 36px; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); }
 .wordmark { display: inline-flex; align-items: center; }
-.u-drip { position: relative; display: inline-block; }
-.u-drip .drip { position: absolute; left: 39%; top: 84%; width: 0.16em; height: 0.2em; background: var(--ember); border-radius: 0 0 0.12em 0.12em; }
-.u-drip .drip::after { content: ""; position: absolute; left: -0.02em; right: -0.02em; bottom: -0.06em; height: 0.19em; border-radius: 50%; background: var(--ember); }
-.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
-.wordmark .drip { display: none; }
 .hero .hero-tagline { margin-top: 0.35em; }
